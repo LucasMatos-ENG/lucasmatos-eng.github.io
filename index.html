@@ -927,10 +927,14 @@
       .nav-tabs {
         overflow-x: auto;
         flex-wrap: nowrap;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
       }
       .nav-tab {
         white-space: nowrap;
+        flex: 0 0 auto;
       }
+      .nav-tab span { white-space: nowrap; }
     }
 
     @media (prefers-reduced-motion: reduce) {
